@@ -139,6 +139,8 @@ adding all the online resources for interview preparation
   - [liquidslr - system-design-notes(github)](https://github.com/liquidslr/system-design-notes)
   - [lld](https://algomaster.io/learn/lld)
   - [](https://systemdesign.io/)
+  - ##
+     [CDN](https://www.belugacdn.com/push-cdn/)
 ## Java
   - [java -tpoint](https://www.tpointtech.com/corejava-interview-questions)
   - [java - interviewBit](https://www.interviewbit.com/java-interview-questions/)
