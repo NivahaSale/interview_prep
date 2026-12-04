@@ -91,6 +91,7 @@ adding all the online resources for interview preparation
   - [unwiredlearning](https://unwiredlearning.com/blog/operating-system-objectives)
 ## OOP's
 - [OOP's](https://algomaster.io/learn/lld)
+- [generics](https://www.tpointtech.com/java-generics)
 ## DBMS
 - [DBMS Notes by love babbar](https://drive.google.com/file/d/1y3KKghRhQjKfbWhvLipMOCCemKd_XdTm/view)
 - [dbms roadmap by love babbar](https://whimsical.com/dbms-roadmap-by-love-babbar-FmUi8ffVop33t3MmpVxPCo)
